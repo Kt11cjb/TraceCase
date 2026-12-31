@@ -1,0 +1,126 @@
+{
+  "python": "3.9.7",
+  "os": "Windows",
+  "os_version": "10.0.26300",
+  "block_bytes": 1048576,
+  "warmups": 1,
+  "repeats": 5,
+  "workloads": [
+    {
+      "files": 1,
+      "mib": 32,
+      "runs": [
+        {
+          "scan_ms": 325.6641,
+          "verify_ms": 58.9741
+        },
+        {
+          "scan_ms": 346.1389,
+          "verify_ms": 61.4099
+        },
+        {
+          "scan_ms": 354.4911,
+          "verify_ms": 60.5624
+        },
+        {
+          "scan_ms": 341.9428,
+          "verify_ms": 58.9528
+        },
+        {
+          "scan_ms": 329.197,
+          "verify_ms": 59.0142
+        }
+      ],
+      "median_ms": 341.9428,
+      "mib_per_second": 93.58290333938893,
+      "median_verify_ms": 59.0142
+    },
+    {
+      "files": 32,
+      "mib": 32,
+      "runs": [
+        {
+          "scan_ms": 900.7902,
+          "verify_ms": 99.7274
+        },
+        {
+          "scan_ms": 886.2062,
+          "verify_ms": 97.3097
+        },
+        {
+          "scan_ms": 832.519,
+          "verify_ms": 105.1936
+        },
+        {
+          "scan_ms": 881.38,
+          "verify_ms": 100.9592
+        },
+        {
+          "scan_ms": 907.4161,
+          "verify_ms": 101.2723
+        }
+      ],
+      "median_ms": 886.2062,
+      "mib_per_second": 36.10897779771796,
+      "median_verify_ms": 100.9592
+    },
+    {
+      "files": 512,
+      "mib": 32,
+      "runs": [
+        {
+          "scan_ms": 9588.5183,
+          "verify_ms": 846.5467
+        },
+        {
+          "scan_ms": 9977.0526,
+          "verify_ms": 911.3003
+        },
+        {
+          "scan_ms": 9197.3027,
+          "verify_ms": 780.7338
+        },
+        {
+          "scan_ms": 9333.2706,
+          "verify_ms": 892.3787
+        },
+        {
+          "scan_ms": 9985.4165,
+          "verify_ms": 826.3719
+        }
+      ],
+      "median_ms": 9588.5183,
+      "mib_per_second": 3.337324808568181,
+      "median_verify_ms": 846.5467
+    },
+    {
+      "files": 4,
+      "mib": 128,
+      "runs": [
+        {
+          "scan_ms": 1044.7088,
+          "verify_ms": 195.7821
+        },
+        {
+          "scan_ms": 1046.3252,
+          "verify_ms": 193.9995
+        },
+        {
+          "scan_ms": 1035.2046,
+          "verify_ms": 197.6036
+        },
+        {
+          "scan_ms": 1088.3349,
+          "verify_ms": 199.9254
+        },
+        {
+          "scan_ms": 1042.9661,
+          "verify_ms": 202.6657
+        }
+      ],
+      "median_ms": 1044.7088,
+      "mib_per_second": 122.52218034346029,
+      "median_verify_ms": 197.6036
+    }
+  ]
+}

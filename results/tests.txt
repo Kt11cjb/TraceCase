@@ -1,0 +1,26 @@
+test_against_naive_oracle (test_tracecase.ByteTests) ... ok
+test_broken_png (test_tracecase.ByteTests) ... ok
+test_headers (test_tracecase.ByteTests) ... ok
+test_overlap (test_tracecase.ByteTests) ... ok
+test_png_allocation_limit (test_tracecase.ByteTests) ... ok
+test_png_exact_range (test_tracecase.ByteTests) ... ok
+test_reparse_flag (test_tracecase.ByteTests) ... ok
+test_anchor_detects_rewritten_manifest (test_tracecase.CaseTests) ... ok
+test_candidate_cap (test_tracecase.CaseTests) ... ok
+test_changed_input_detected (test_tracecase.CaseTests) ... ok
+test_changed_removed_added (test_tracecase.CaseTests) ... ok
+test_demo_findings (test_tracecase.CaseTests) ... ok
+test_empty_directory (test_tracecase.CaseTests) ... ok
+test_escaping_and_tie_order (test_tracecase.CaseTests) ... ok
+test_failure_does_not_seal (test_tracecase.CaseTests) ... ok
+test_known_digest_and_no_source_write (test_tracecase.CaseTests) ... ok
+test_offset_cap_preserves_count (test_tracecase.CaseTests) ... ok
+test_refuse_nested_and_existing (test_tracecase.CaseTests) ... ok
+test_term_limits (test_tracecase.CaseTests) ... ok
+test_unicode_byte_offsets (test_tracecase.CaseTests) ... ok
+test_unsafe_manifest_path_not_followed (test_tracecase.CaseTests) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.468s
+
+OK
